@@ -1,8 +1,6 @@
 {
-    "protocol": "wss",
-    "updated_at": "2026-05-16 01:13:33",
-    "ip": "renew-hat-peter-final.trycloudflare.com",
+    "ip": "api.trycloudflare.com",
     "port": 443,
-    "lhr_ip": "a09398296f29e5.lhr.life",
-    "lhr_port": 443
+    "protocol": "wss",
+    "updated_at": "2026-12-09 09:07:20"
 }
